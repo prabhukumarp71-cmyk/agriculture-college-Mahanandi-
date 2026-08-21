@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agriculture College Mahanandi</title>
+<meta name="description" content="Agriculture College Mahanandi - Academics, campus life, departments, admissions, notices and student activities.">
+<style>
+:root{--green:#176b3a;--dark:#0c3b24;--lime:#8bc34a;--cream:#f7f5ea;--gold:#e6b84d;--text:#173326;--muted:#63736a;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,92%);margin:auto}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(12,59,36,.96);color:white;backdrop-filter:blur(12px)}
+.navbar{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}
+.logo-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#a9d85b,#3c9d58);font-size:22px}
+.navlinks{display:flex;gap:24px;align-items:center;font-size:14px}
+.navlinks a{opacity:.9}.navlinks a:hover{color:#b9e46d}
+.menu{display:none;background:none;border:0;color:white;font-size:28px}
+.hero{min-height:680px;padding:150px 0 80px;color:white;position:relative;overflow:hidden;background:linear-gradient(110deg,rgba(8,47,28,.92),rgba(20,104,58,.68)),url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85") center/cover}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(173,220,89,.12);right:-180px;top:80px}
+.hero-content{position:relative;z-index:2;max-width:720px}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;color:#c7e77b;font-size:13px;font-weight:800;margin-bottom:15px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin-bottom:22px}
+.hero p{font-size:19px;max-width:650px;color:#edf7ef}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:13px 20px;border-radius:9px;font-weight:750;border:1px solid transparent;display:inline-block}
+.btn.primary{background:#a8d45b;color:#143b22}.btn.secondary{border-color:rgba(255,255,255,.5);color:white}
+.stats{margin-top:58px;display:flex;gap:12px;flex-wrap:wrap}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:16px 20px;border-radius:14px;min-width:140px}
+.stat strong{font-size:25px;display:block}.stat span{font-size:12px;color:#d8e8dc}
+section{padding:85px 0}.cream{background:var(--cream)}
+.section-head{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:38px}
+.section-head h2{font-size:38px;line-height:1.1}.section-head p{max-width:550px;color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.photo{min-height:430px;border-radius:24px;background:url("https://images.unsplash.com/photo-1523742810141-6a8b7a5f3b2f?auto=format&fit=crop&w=1100&q=85") center/cover;box-shadow:0 20px 50px rgba(22,72,43,.18)}
+.about h2{font-size:42px;line-height:1.1;margin:10px 0 20px}.about p{color:var(--muted);margin-bottom:16px}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{background:#e8f2dc;color:#285d39;padding:8px 12px;border-radius:99px;font-size:13px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid #e5ebe4;border-radius:18px;padding:25px;transition:.25s;box-shadow:0 7px 24px rgba(17,52,31,.05)}
+.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px rgba(17,52,31,.11)}
+.icon{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:#e7f1d9;font-size:24px;margin-bottom:18px}
+.card h3{margin-bottom:8px}.card p{color:var(--muted);font-size:14px}
+.notice-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.notice{display:flex;gap:15px;padding:17px 0;border-bottom:1px solid #e5ebe4}.date{min-width:55px;text-align:center;border-radius:10px;background:#eaf3df;padding:6px;color:var(--green);font-weight:800;font-size:12px}.date b{display:block;font-size:21px;line-height:1}
+.event{background:var(--dark);color:white;border-radius:20px;padding:30px}.event p{color:#c8dbce}.event .btn{margin-top:20px;background:white;color:var(--dark)}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:190px;gap:12px}.gallery div{border-radius:16px;background-size:cover;background-position:center}.gallery .big{grid-row:span 2}
+.cta{background:linear-gradient(120deg,#123f28,#247345);color:white;border-radius:28px;padding:55px;display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font-size:38px}.cta p{color:#d6e8db;max-width:650px}
+footer{background:#082718;color:#c8d8cd;padding:50px 0 25px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}.footer-title{color:white;font-weight:800;margin-bottom:12px}.footer-links{display:grid;gap:7px;font-size:14px}.copyright{border-top:1px solid #244936;margin-top:35px;padding-top:20px;font-size:12px;display:flex;justify-content:space-between}
+@media(max-width:800px){.navlinks{display:none}.menu{display:block}.navbar.open .navlinks{display:flex;position:absolute;top:72px;left:0;right:0;background:#0c3b24;padding:20px;flex-direction:column}.about,.notice-wrap{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.gallery .big{grid-row:span 1}.footer-grid{grid-template-columns:1fr 1fr}.cta{display:block}}
+@media(max-width:520px){section{padding:65px 0}.grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:8px}.hero{min-height:650px}.stats{display:grid;grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="container navbar" id="navbar">
+    <a class="logo" href="#home"><span class="logo-mark">🌱</span><span>Agriculture College<br><small style="font-weight:500;opacity:.75">Mahanandi</small></span></a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#academics">Academics</a><a href="#campus">Campus</a><a href="#notices">Notices</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </div>
+    <button class="menu" aria-label="Menu" onclick="document.getElementById('navbar').classList.toggle('open')">☰</button>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+ <div class="container hero-content">
+   <div class="eyebrow">Knowledge • Agriculture • Innovation</div>
+   <h1>Growing knowledge.<br>Growing the future.</h1>
+   <p>A modern digital home for Agriculture College, Mahanandi, connecting students, faculty, campus life and agricultural innovation.</p>
+   <div class="buttons"><a class="btn primary" href="#academics">Explore Academics</a><a class="btn secondary" href="#contact">Contact College</a></div>
+   <div class="stats"><div class="stat"><strong>🌾</strong><span>Agricultural Education</span></div><div class="stat"><strong>🔬</strong><span>Research & Innovation</span></div><div class="stat"><strong>🤝</strong><span>Student Community</span></div></div>
+ </div>
+</header>
+
+<section id="about">
+ <div class="container about">
+  <div class="photo"></div>
+  <div>
+   <div class="eyebrow" style="color:var(--green)">About the college</div>
+   <h2>Where agriculture meets opportunity.</h2>
+   <p>Agriculture College, Mahanandi is presented here as a student-friendly digital campus hub. The site can be expanded with official college information, departments, faculty profiles, admissions details, notices and campus resources.</p>
+   <p>Built around agriculture, learning and community, the website gives students a simple place to discover what is happening on campus.</p>
+   <div class="pills"><span class="pill">Agriculture</span><span class="pill">Research</span><span class="pill">Extension</span><span class="pill">Student Life</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="cream" id="academics">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow" style="color:var(--green)">Academic ecosystem</div><h2>Learn. Experiment. Grow.</h2></div><p>Core areas can be linked to detailed department pages, syllabi, faculty information and practical learning resources.</p></div>
+  <div class="grid">
+   <div class="card"><div class="icon">🌾</div><h3>Crop Science</h3><p>Crop production, agronomy, field practices and sustainable production systems.</p></div>
+   <div class="card"><div class="icon">🧬</div><h3>Genetics & Plant Breeding</h3><p>Explore genetics, breeding methods, variation and improved crop varieties.</p></div>
+   <div class="card"><div class="icon">🌱</div><h3>Soil Science</h3><p>Understand soils, fertility, water relations and nutrient management.</p></div>
+   <div class="card"><div class="icon">🐛</div><h3>Plant Protection</h3><p>Plant pathology, entomology and integrated approaches to crop protection.</p></div>
+   <div class="card"><div class="icon">💧</div><h3>Agri Engineering</h3><p>Irrigation, farm machinery, post-harvest systems and agricultural technology.</p></div>
+   <div class="card"><div class="icon">📈</div><h3>Agricultural Economics</h3><p>Farm management, markets, agribusiness and rural development concepts.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="campus">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow" style="color:var(--green)">Campus life</div><h2>More than a classroom.</h2></div><p>Give students one place to discover clubs, practical learning, events, achievements and campus activities.</p></div>
+  <div class="grid">
+   <div class="card"><div class="icon">🧑‍🌾</div><h3>Field Practical Learning</h3><p>Hands-on exposure through fields, demonstrations and agricultural activities.</p></div>
+   <div class="card"><div class="icon">🏆</div><h3>Student Achievements</h3><p>Showcase academic, sports, cultural and agricultural achievements.</p></div>
+   <div class="card"><div class="icon">🎉</div><h3>Events & Clubs</h3><p>Freshers, college festivals, seminars, workshops and student clubs.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="cream" id="notices">
+ <div class="container notice-wrap">
+  <div>
+   <div class="eyebrow" style="color:var(--green)">Latest updates</div><h2 style="font-size:38px;margin-bottom:15px">Notices & Announcements</h2>
+   <div class="notice"><div class="date"><b>21</b>AUG</div><div><strong>College website launched</strong><p style="color:var(--muted);font-size:13px">Welcome to the digital campus portal.</p></div></div>
+   <div class="notice"><div class="date"><b>--</b>NEW</div><div><strong>Admissions & academic notices</strong><p style="color:var(--muted);font-size:13px">Official notices can be published here by the college.</p></div></div>
+   <div class="notice"><div class="date"><b>--</b>EVENT</div><div><strong>Upcoming college events</strong><p style="color:var(--muted);font-size:13px">Seminars, workshops and student activities.</p></div></div>
+  </div>
+  <div class="event"><div class="eyebrow">Digital campus</div><h2>One portal for students.</h2><p>Future-ready features can include online notices, student resources, timetable, examination updates, faculty directory and downloadable documents.</p><a class="btn" href="#contact">Get in touch</a></div>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow" style="color:var(--green)">Campus gallery</div><h2>Life at Mahanandi</h2></div><p>Replace these sample images with official college campus, laboratory, field and event photographs.</p></div>
+  <div class="gallery">
+   <div class="big" style="background-image:url('https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?auto=format&fit=crop&w=1000&q=85')"></div>
+   <div style="background-image:url('https://images.unsplash.com/photo-1586771107445-d3ca888129ce?auto=format&fit=crop&w=700&q=85')"></div>
+   <div style="background-image:url('https://images.unsplash.com/photo-1530507629858-e4977d30e9e0?auto=format&fit=crop&w=700&q=85')"></div>
+   <div style="background-image:url('https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=700&q=85')"></div>
+   <div style="background-image:url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=85')"></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="cream">
+ <div class="container">
+  <div class="cta"><div><div class="eyebrow">Connect with us</div><h2>A digital campus, built for students.</h2><p>Add official phone numbers, email, address, social links and a Google Maps location here.</p></div><a class="btn" href="mailto:college@example.edu">Email College</a></div>
+ </div>
+</section>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div><div class="footer-title">🌱 Agriculture College Mahanandi</div><p style="font-size:14px">A modern website concept for the college community.</p></div>
+   <div><div class="footer-title">Quick Links</div><div class="footer-links"><a href="#about">About</a><a href="#academics">Academics</a><a href="#notices">Notices</a><a href="#gallery">Gallery</a></div></div>
+   <div><div class="footer-title">Contact</div><div class="footer-links"><span>Mahanandi, Andhra Pradesh</span><span>Official email: to be added</span><span>Phone: to be added</span></div></div>
+  </div>
+  <div class="copyright"><span>© 2026 Agriculture College Mahanandi</span><span>Website concept • Replace sample content with official details</span></div>
+ </div>
+</footer>
+</body>
+</html>
